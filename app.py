@@ -5,6 +5,7 @@ from flask import Flask, jsonify, request, send_from_directory
 from flask_cors import CORS
 import sqlite3
 import uuid
+import os
 from pathlib import Path
 from werkzeug.utils import secure_filename
 
@@ -14,10 +15,18 @@ CORS(app)
 # DATABASE AND UPLOAD SETTINGS
 
 BASE_DIR = Path(__file__).resolve().parent
-DATABASE = BASE_DIR / "resqlink.db"
 
-UPLOAD_FOLDER = BASE_DIR / "uploads"
-UPLOAD_FOLDER.mkdir(exist_ok=True)
+DATABASE = Path(os.environ.get(
+    "DATABASE_PATH",
+    str(BASE_DIR / "resqlink.db")
+))
+
+UPLOAD_FOLDER = Path(os.environ.get(
+    "UPLOAD_FOLDER",
+    str(BASE_DIR / "uploads")
+))
+
+UPLOAD_FOLDER.mkdir(parents=True, exist_ok=True)
 
 ALLOWED_AUDIO_EXTENSIONS = {"webm", "ogg", "mp4", "wav"}
 MAX_AUDIO_SIZE = 10 * 1024 * 1024
@@ -482,15 +491,9 @@ def file_too_large(error):
 
 
 # START APPLICATION
+init_db()
 
 if __name__ == "__main__":
-    init_db()
-
     print("ResQLink backend is starting...")
     print("Server: http://127.0.0.1:5000")
-
-    app.run(
-        host="127.0.0.1",
-        port=5000,
-        debug=True
-    )
+    app.run(host="127.0.0.1", port=5000, debug=True)
