@@ -1,0 +1,922 @@
+
+/* =====================================
+   RESQLINK - COMPLETE WEBSITE DESIGN
+===================================== */
+
+/* GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f5f8fc;
+    color: #24344d;
+    line-height: 1.6;
+}
+
+section {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+section h2 {
+    color: #173b68;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+section > p {
+    color: #65758b;
+    margin-bottom: 25px;
+}
+
+
+/* =====================================
+   HEADER AND NAVIGATION
+===================================== */
+
+.main-header {
+    background: linear-gradient(120deg, #123d70, #176b87);
+    color: white;
+    text-align: center;
+    padding: 22px 5% 0;
+    box-shadow: 0 4px 15px rgba(0, 35, 70, 0.15);
+}
+
+.header-content h1 {
+    font-size: 34px;
+    letter-spacing: 1px;
+}
+
+.header-content p {
+    color: #d9efff;
+    margin-top: 5px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 18px 0;
+    margin-top: 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 9px 15px;
+    border-radius: 7px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: translateY(-2px);
+}
+
+
+/* =====================================
+   HOME SECTION
+===================================== */
+
+.hero-section {
+    min-height: 430px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background:
+        linear-gradient(120deg, #e7f3ff, #d9f5f3);
+    padding: 70px 8%;
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.hero-tag {
+    display: inline-block;
+    color: #087e8b;
+    background: #d4f3ef;
+    padding: 7px 16px;
+    border-radius: 25px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.hero-content h2 {
+    color: #153d68;
+    font-size: 42px;
+    margin: 20px 0;
+    line-height: 1.3;
+}
+
+.hero-content p {
+    max-width: 700px;
+    margin: 12px auto;
+    color: #53677f;
+    font-size: 17px;
+}
+
+.primary-button {
+    display: inline-block;
+    background: #d92340;
+    color: white;
+    text-decoration: none;
+    padding: 13px 25px;
+    border-radius: 8px;
+    margin-top: 22px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.primary-button:hover {
+    background: #a9132c;
+    transform: translateY(-3px);
+}
+
+
+/* =====================================
+   MISSION SECTION
+===================================== */
+
+#mission {
+    background: linear-gradient(135deg, #f0eaff, #e5f5ff);
+    border-top: 5px solid #6842bd;
+}
+
+.mission-heading {
+    max-width: 750px;
+    margin: auto;
+}
+
+.mission-tag {
+    display: inline-block;
+    background: #6842bd;
+    color: white;
+    padding: 5px 16px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+}
+
+.mission-heading h2 {
+    color: #4527a0;
+    font-size: 32px;
+}
+
+.mission-heading p {
+    color: #465675;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.mission-quote {
+    background: linear-gradient(120deg, #d92542, #8438a8);
+    color: white;
+    padding: 30px 22px;
+    border-radius: 16px;
+    margin: 28px auto;
+    max-width: 850px;
+    box-shadow: 0 8px 22px rgba(142, 54, 168, 0.2);
+}
+
+.quote-symbol {
+    display: block;
+    font-family: Georgia, serif;
+    font-size: 55px;
+    color: #ffd6a5;
+    line-height: 1;
+}
+
+.mission-quote h3 {
+    color: white;
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 23px;
+    line-height: 1.6;
+}
+
+.mission-quote p {
+    color: #ffe4e8;
+    margin-top: 12px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.faith-quote {
+    max-width: 850px;
+    margin: 25px auto 0;
+    padding: 25px;
+    background: linear-gradient(135deg, #fff9e9, #f4edff);
+    border: 1px solid #e6d5a8;
+    border-left: 5px solid #d6a63c;
+    border-radius: 13px;
+    box-shadow: 0 5px 15px rgba(90, 70, 120, 0.07);
+}
+
+.faith-icon {
+    color: #c18a20;
+    font-size: 25px;
+}
+
+.faith-quote p {
+    font-family: Georgia, serif;
+    font-style: italic;
+    color: #594477;
+    font-size: 17px;
+    line-height: 1.8;
+    margin: 8px 0;
+}
+
+.faith-credit {
+    color: #a47725;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+
+/* =====================================
+   EMERGENCY ALERTS
+===================================== */
+
+#alerts {
+    background: #ffffff;
+}
+
+.alerts-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 25px;
+    text-align: left;
+}
+
+.alert-card {
+    background: #fff0f1;
+    border-left: 5px solid #d92340;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(30, 50, 80, 0.08);
+    transition: 0.3s;
+}
+
+.alert-card:hover {
+    transform: translateY(-5px);
+}
+
+.alert-card h3 {
+    color: #b51e35;
+    margin-bottom: 10px;
+}
+
+.alert-card p {
+    color: #526174;
+    margin: 7px 0;
+}
+
+.alert-card.moderate,
+.alert-card:has(.moderate) {
+    background: #fff5e8;
+    border-left-color: #ee941e;
+}
+
+.alert-card.information,
+.alert-card:has(.information) {
+    background: #eaf3ff;
+    border-left-color: #2878d0;
+}
+
+.demo-notice {
+    font-size: 13px;
+    color: #8a5b27;
+    background: #fff5df;
+    padding: 12px;
+    border-radius: 7px;
+    margin-top: 20px;
+}
+
+
+/* =====================================
+   SOS SECTION
+===================================== */
+
+#sos {
+    background: linear-gradient(135deg, #fff0f1, #fff8f8);
+}
+
+.sos-container {
+    max-width: 650px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 6px 22px rgba(130, 40, 50, 0.1);
+}
+
+.sos-button {
+    width: 125px;
+    height: 125px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #f02c45, #bd102e);
+    color: white;
+    font-size: 32px;
+    font-weight: bold;
+    border: 7px solid #ffe1e5;
+    cursor: pointer;
+    box-shadow: 0 6px 18px rgba(200, 20, 50, 0.25);
+    transition: 0.3s;
+}
+
+.sos-button:hover {
+    transform: scale(1.06);
+}
+
+#locationStatus {
+    margin: 18px 0;
+    color: #526174;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+    border: none;
+    transition: 0.3s;
+}
+
+#getLocationButton {
+    background: #e8f4ff;
+    color: #1762a3;
+    padding: 11px 18px;
+    border-radius: 7px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+#getLocationButton:hover {
+    background: #cfe7ff;
+}
+
+
+/* FORMS */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    text-align: left;
+    margin-top: 20px;
+}
+
+form label {
+    color: #263e5d;
+    font-weight: 600;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd7e5;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 14px;
+    background: #fbfdff;
+    color: #263e5d;
+    outline: none;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #2587b4;
+    box-shadow: 0 0 0 3px rgba(37, 135, 180, 0.1);
+}
+
+textarea {
+    resize: vertical;
+}
+
+.submit-button {
+    background: #d92340;
+    color: white;
+    padding: 13px;
+    border-radius: 7px;
+    font-weight: bold;
+}
+
+.submit-button:hover {
+    background: #ad1730;
+}
+
+#sosStatus {
+    margin-top: 15px;
+    font-weight: 600;
+}
+
+
+/* EMERGENCY CALL */
+
+.emergency-call {
+    margin-top: 30px;
+    padding: 22px;
+    background: #fff0f1;
+    border-radius: 12px;
+    border: 1px solid #ffd1d8;
+}
+
+.emergency-call h3 {
+    color: #b51e35;
+    margin-bottom: 8px;
+}
+
+.call-button {
+    display: inline-block;
+    background: linear-gradient(120deg, #ed243e, #bd102e);
+    color: white;
+    padding: 12px 25px;
+    border-radius: 7px;
+    margin-top: 12px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.call-button:hover {
+    background: #a80f29;
+}
+
+
+/* =====================================
+   VOICE MESSAGE
+===================================== */
+
+#voice {
+    background: #eaf6ff;
+}
+
+.voice-container {
+    max-width: 650px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 5px 18px rgba(30, 70, 110, 0.08);
+}
+
+.voice-container button {
+    padding: 11px 17px;
+    margin: 6px;
+    border-radius: 7px;
+    background: #176b91;
+    color: white;
+    font-weight: bold;
+}
+
+.voice-container button:hover {
+    background: #104d6b;
+}
+
+.voice-container button:disabled {
+    background: #aab9c6;
+    cursor: not-allowed;
+}
+
+#recordingStatus {
+    margin: 15px 0;
+    color: #526174;
+}
+
+#audioPreview {
+    width: 100%;
+    margin-top: 12px;
+}
+
+
+/* =====================================
+   DASHBOARD
+===================================== */
+
+#dashboard {
+    background: #f0f6fc;
+}
+
+.dashboard-heading {
+    margin-bottom: 30px;
+}
+
+.dashboard-tag {
+    display: inline-block;
+    background: #d8f1ef;
+    color: #087e80;
+    padding: 6px 15px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.dashboard-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 20px;
+    margin: 25px 0;
+}
+
+.dashboard-card {
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 5px 16px rgba(30, 55, 90, 0.08);
+    border-top: 5px solid #2677b8;
+    transition: 0.3s;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-5px);
+}
+
+.dashboard-card span {
+    font-size: 27px;
+}
+
+.dashboard-card h3 {
+    font-size: 16px;
+    margin: 10px 0;
+    color: #526174;
+}
+
+.dashboard-card p {
+    font-size: 32px;
+    font-weight: bold;
+    color: #173b68;
+}
+
+.pending-card {
+    border-top-color: #e04448;
+}
+
+.pending-card p {
+    color: #d52b3d;
+}
+
+.resolved-card {
+    border-top-color: #209b72;
+}
+
+.resolved-card p {
+    color: #16855f;
+}
+
+
+/* PROGRESS BAR */
+
+.progress-section {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 13px;
+    box-shadow: 0 5px 16px rgba(30, 55, 90, 0.07);
+    text-align: left;
+}
+
+.progress-section h3 {
+    color: #173b68;
+    margin-bottom: 20px;
+}
+
+.progress-details {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    color: #526174;
+    font-weight: 600;
+}
+
+#resolutionPercentage {
+    color: #16855f;
+    font-size: 19px;
+}
+
+.progress-track {
+    width: 100%;
+    height: 15px;
+    background: #e5edf4;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(90deg, #1aaf82, #087d9b);
+    border-radius: 20px;
+    transition: width 0.5s ease;
+}
+
+#progressMessage {
+    color: #65758b;
+    margin-top: 12px;
+    font-size: 13px;
+}
+
+
+/* SEARCH AND FILTER */
+
+.dashboard-controls {
+    display: flex;
+    gap: 12px;
+    max-width: 850px;
+    margin: 30px auto;
+}
+
+.dashboard-controls input {
+    flex: 2;
+}
+
+.dashboard-controls select {
+    flex: 1;
+}
+
+
+/* REQUEST CARDS */
+
+#requestsContainer {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 18px;
+    text-align: left;
+}
+
+.request-card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    border-left: 5px solid #e04448;
+    box-shadow: 0 4px 14px rgba(30, 55, 90, 0.08);
+}
+
+.request-card.resolved {
+    border-left-color: #209b72;
+}
+
+.request-card h3 {
+    color: #173b68;
+    margin-bottom: 10px;
+}
+
+.request-card p {
+    margin: 7px 0;
+    color: #526174;
+}
+
+.request-card button {
+    padding: 9px 14px;
+    background: #16855f;
+    color: white;
+    border-radius: 6px;
+    margin-top: 12px;
+}
+
+.request-card button:hover {
+    background: #0d6647;
+}
+
+
+/* MAP AREA */
+
+.map-section {
+    margin-top: 40px;
+    padding: 25px;
+    background: white;
+    border-radius: 13px;
+    box-shadow: 0 4px 15px rgba(30, 55, 90, 0.07);
+}
+
+.map-section h3 {
+    color: #173b68;
+    margin-bottom: 8px;
+}
+
+.rescue-map {
+    min-height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eaf3f9;
+    border: 1px dashed #9db8ce;
+    border-radius: 10px;
+    padding: 20px;
+    color: #65758b;
+    margin-top: 15px;
+}
+
+
+/* =====================================
+   COORDINATOR SECTION
+===================================== */
+
+#coordinator {
+    background: #ffffff;
+}
+
+#alertForm {
+    max-width: 650px;
+    margin: 25px auto;
+    background: #f5f9fd;
+    padding: 25px;
+    border-radius: 13px;
+    box-shadow: 0 4px 15px rgba(30, 55, 90, 0.06);
+}
+
+#alertSubmitButton {
+    background: #176b91;
+    color: white;
+    padding: 12px;
+    border-radius: 7px;
+    font-weight: bold;
+}
+
+#alertSubmitButton:hover {
+    background: #104d6b;
+}
+
+#cancelEditButton {
+    background: #6b7280;
+    color: white;
+    padding: 10px;
+    border-radius: 7px;
+}
+
+#cancelEditButton:hover {
+    background: #4b5563;
+}
+
+
+/* =====================================
+   ABOUT SECTION
+===================================== */
+
+#about {
+    background: linear-gradient(120deg, #e9f4ff, #e9f8f5);
+}
+
+#about p {
+    max-width: 850px;
+    margin: 12px auto;
+    color: #526174;
+    line-height: 1.8;
+}
+
+
+/* =====================================
+   CONTACT
+===================================== */
+
+#contact {
+    background: #fff1f2;
+    border-top: 4px solid #d92340;
+}
+
+#contact p {
+    color: #526174;
+    margin: 10px 0;
+}
+
+
+/* =====================================
+   FOOTER
+===================================== */
+
+footer {
+    background: linear-gradient(120deg, #123d70, #176b87);
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+footer h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: #dcefff;
+    margin: 8px 0;
+}
+
+
+/* =====================================
+   ACCESSIBILITY AND INTERACTION
+===================================== */
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #e6a832;
+    outline-offset: 3px;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 768px) {
+
+    section {
+        padding: 45px 5%;
+    }
+
+    .header-content h1 {
+        font-size: 27px;
+    }
+
+    nav {
+        gap: 5px;
+    }
+
+    nav a {
+        padding: 8px 10px;
+        font-size: 13px;
+    }
+
+    .hero-content h2 {
+        font-size: 30px;
+    }
+
+    .hero-content p {
+        font-size: 15px;
+    }
+
+    section h2 {
+        font-size: 25px;
+    }
+
+    .mission-quote h3 {
+        font-size: 19px;
+    }
+
+    .faith-quote p {
+        font-size: 15px;
+    }
+
+    .dashboard-controls {
+        flex-direction: column;
+    }
+
+    .dashboard-container {
+        grid-template-columns: 1fr;
+    }
+
+    .sos-container {
+        padding: 20px;
+    }
+
+    .progress-section {
+        padding: 18px;
+    }
+}
+
+@media (max-width: 450px) {
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav a {
+        width: 100%;
+    }
+
+    .hero-content h2 {
+        font-size: 26px;
+    }
+
+    .voice-container button {
+        width: 100%;
+        margin: 5px 0;
+    }
+
+    .mission-heading h2 {
+        font-size: 26px;
+    }
+
+}

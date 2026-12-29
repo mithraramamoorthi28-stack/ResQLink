@@ -1,0 +1,534 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ResQLink | Emergency Communication & Rescue Coordination</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="main-header">
+
+        <div class="header-content">
+            <h1>🚨 ResQLink</h1>
+            <p>Smart Emergency Communication and Rescue Coordination</p>
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#mission">Our Mission</a>
+            <a href="#alerts">Alerts</a>
+            <a href="#sos">Emergency SOS</a>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#coordinator">Coordinator</a>
+            <a href="#about">About</a>
+        </nav>
+
+    </header>
+
+
+    <!-- HOME -->
+    <section id="home" class="hero-section">
+
+        <div class="hero-content">
+
+            <span class="hero-tag">SMART EMERGENCY RESPONSE PLATFORM</span>
+
+            <h2>When Every Second Matters,<br>Stay Connected.</h2>
+
+            <p>
+                A technology-based platform designed to support
+                emergency communication, location sharing and
+                organised rescue coordination during disasters.
+            </p>
+
+            <a href="#sos" class="primary-button">
+                Request Emergency Help
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- MISSION -->
+    <section id="mission">
+
+        <div class="mission-heading">
+
+            <span class="mission-tag">OUR PURPOSE</span>
+
+            <h2>Our Mission</h2>
+
+            <p>
+                To make emergency communication easier, share vital
+                location information and support organised rescue
+                coordination through smart technology.
+            </p>
+
+        </div>
+
+        <div class="mission-quote">
+
+            <span class="quote-symbol">“</span>
+
+            <h3>
+                Where hope begins, help finds a way.
+                Every life matters.
+            </h3>
+
+            <p>— Team ResQLink</p>
+
+        </div>
+
+        <div class="faith-quote">
+
+            <span class="faith-icon">✦</span>
+
+            <p>
+                With faith in our hearts and hope in our actions,
+                let no one feel alone in an emergency.
+            </p>
+
+            <span class="faith-credit">
+                FAITH • HOPE • HUMANITY
+            </span>
+
+        </div>
+
+    </section>
+
+
+    <!-- EMERGENCY ALERTS -->
+    <section id="alerts">
+
+        <h2>Emergency Alerts</h2>
+
+        <p>
+            Stay informed about emergency situations through
+            the alerts displayed on this platform.
+        </p>
+
+        <div id="alertsContainer" class="alerts-container">
+            <!-- Alerts loaded from Flask backend -->
+        </div>
+
+        <p class="demo-notice">
+            Note: Alerts displayed in this prototype are demonstration
+            alerts and are not live official disaster warnings.
+        </p>
+
+    </section>
+
+
+    <!-- SOS EMERGENCY -->
+    <section id="sos">
+
+        <h2>Emergency SOS</h2>
+
+        <p>
+            Request emergency assistance by providing your emergency
+            details and location.
+        </p>
+
+        <div class="sos-container">
+
+            <button
+                id="sosButton"
+                class="sos-button"
+                type="button"
+            >
+                SOS
+            </button>
+
+            <p id="locationStatus">
+                Location not detected yet.
+            </p>
+
+            <button id="getLocationButton" type="button">
+                📍 Get My Location
+            </button>
+
+
+            <form id="sosForm">
+
+                <label for="emergencyType">
+                    Emergency Type
+                </label>
+
+                <select id="emergencyType" required>
+                    <option value="">Select Emergency</option>
+                    <option value="Flood">Flood</option>
+                    <option value="Fire">Fire</option>
+                    <option value="Medical Emergency">Medical Emergency</option>
+                    <option value="Accident">Accident</option>
+                    <option value="Cyclone">Cyclone</option>
+                    <option value="Earthquake">Earthquake</option>
+                    <option value="Other">Other</option>
+                </select>
+
+
+                <label for="emergencyMessage">
+                    Describe Your Emergency
+                </label>
+
+                <textarea
+                    id="emergencyMessage"
+                    placeholder="Describe your emergency situation..."
+                    rows="4"
+                ></textarea>
+
+
+                <button type="submit" class="submit-button">
+                    Submit Emergency Request
+                </button>
+
+            </form>
+
+            <p id="sosStatus"></p>
+
+
+            <div class="emergency-call">
+
+                <h3>Need Immediate Assistance?</h3>
+
+                <p>
+                    For immediate emergency assistance in India,
+                    contact the emergency helpline.
+                </p>
+
+                <a href="tel:112" class="call-button">
+                    📞 Call 112
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- VOICE MESSAGE -->
+    <section id="voice">
+
+        <h2>Voice Emergency Message</h2>
+
+        <p>
+            Record a voice message to explain your emergency situation.
+        </p>
+
+        <div class="voice-container">
+
+            <button id="startRecording" type="button">
+                🎙 Start Recording
+            </button>
+
+            <button
+                id="stopRecording"
+                type="button"
+                disabled
+            >
+                Stop Recording
+            </button>
+
+            <button id="clearRecording" type="button">
+                Clear Recording
+            </button>
+
+            <p id="recordingStatus">
+                Recording not started.
+            </p>
+
+            <audio id="audioPreview" controls></audio>
+
+        </div>
+
+    </section>
+
+
+    <!-- RESCUE COORDINATION DASHBOARD -->
+    <section id="dashboard">
+
+        <div class="dashboard-heading">
+
+            <span class="dashboard-tag">COORDINATION CENTRE</span>
+
+            <h2>Rescue Coordination Dashboard</h2>
+
+            <p>
+                Monitor emergency requests and track their resolution.
+            </p>
+
+        </div>
+
+
+        <!-- STATISTICS -->
+        <div class="dashboard-container">
+
+            <div class="dashboard-card total-card">
+                <span>📋</span>
+                <h3>Total Requests</h3>
+                <p id="totalRequests">0</p>
+            </div>
+
+            <div class="dashboard-card pending-card">
+                <span>⏳</span>
+                <h3>Pending Requests</h3>
+                <p id="pendingRequests">0</p>
+            </div>
+
+            <div class="dashboard-card resolved-card">
+                <span>✅</span>
+                <h3>Resolved Requests</h3>
+                <p id="resolvedRequests">0</p>
+            </div>
+
+        </div>
+
+
+        <!-- RESOLUTION PROGRESS -->
+        <div class="progress-section">
+
+            <h3>Emergency Resolution Progress</h3>
+
+            <div class="progress-details">
+
+                <span>Overall Completion</span>
+
+                <strong id="resolutionPercentage">0%</strong>
+
+            </div>
+
+            <div
+                class="progress-track"
+                role="progressbar"
+                aria-label="Emergency resolution progress"
+                aria-valuemin="0"
+                aria-valuemax="100"
+                aria-valuenow="0"
+                id="resolutionProgressTrack"
+            >
+
+                <div
+                    class="progress-fill"
+                    id="resolutionProgressBar"
+                ></div>
+
+            </div>
+
+            <p id="progressMessage">
+                Waiting for emergency requests.
+            </p>
+
+        </div>
+
+
+        <!-- SEARCH AND FILTER -->
+        <div class="dashboard-controls">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search emergency requests..."
+            >
+
+            <select id="statusFilter">
+
+                <option value="All">All Requests</option>
+                <option value="Pending">Pending</option>
+                <option value="Resolved">Resolved</option>
+
+            </select>
+
+        </div>
+
+
+        <!-- REQUEST LIST -->
+        <div id="requestsContainer">
+
+            <!-- Emergency requests loaded from backend -->
+
+        </div>
+
+
+        <!-- RESCUE LOCATION MAP -->
+        <div class="map-section">
+
+            <h3>Emergency Locations</h3>
+
+            <p>
+                View the reported emergency locations geographically.
+            </p>
+
+            <div id="rescueMap" class="rescue-map">
+
+                <p>
+                    Emergency location map will appear here
+                    when map integration is configured.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- COORDINATOR ALERT MANAGEMENT -->
+    <section id="coordinator">
+
+        <h2>Coordinator Alert Management</h2>
+
+        <p>
+            Coordinators can create and manage demonstration
+            emergency alerts.
+        </p>
+
+        <form id="alertForm">
+
+            <label for="alertType">
+                Alert Type
+            </label>
+
+            <select id="alertType" required>
+
+                <option value="">Select Alert Type</option>
+                <option value="Flood">Flood</option>
+                <option value="Cyclone">Cyclone</option>
+                <option value="Earthquake">Earthquake</option>
+                <option value="Fire">Fire</option>
+                <option value="Other">Other</option>
+
+            </select>
+
+
+            <label for="alertArea">
+                Affected Area
+            </label>
+
+            <input
+                type="text"
+                id="alertArea"
+                placeholder="Enter affected area"
+                required
+            >
+
+
+            <label for="alertLevel">
+                Alert Level
+            </label>
+
+            <select id="alertLevel" required>
+
+                <option value="">Select Alert Level</option>
+                <option value="High">High</option>
+                <option value="Moderate">Moderate</option>
+                <option value="Information">Information</option>
+
+            </select>
+
+
+            <label for="alertMessage">
+                Alert Message
+            </label>
+
+            <textarea
+                id="alertMessage"
+                placeholder="Enter alert details..."
+                rows="4"
+                required
+            ></textarea>
+
+
+            <button type="submit" id="alertSubmitButton">
+                Publish Alert
+            </button>
+
+            <button
+                type="button"
+                id="cancelEditButton"
+                hidden
+            >
+                Cancel Edit
+            </button>
+
+        </form>
+
+        <p class="demo-notice">
+            Coordinator-entered alerts are demonstration alerts,
+            not live official disaster warnings.
+        </p>
+
+    </section>
+
+
+    <!-- ABOUT -->
+    <section id="about">
+
+        <h2>About ResQLink</h2>
+
+        <p>
+            ResQLink is a student-developed prototype designed
+            to demonstrate how technology can support emergency
+            communication and rescue coordination.
+        </p>
+
+        <p>
+            The platform combines emergency request submission,
+            location sharing, voice messages, emergency alerts
+            and a rescue coordination dashboard.
+        </p>
+
+    </section>
+
+
+    <!-- CONTACT -->
+    <section id="contact">
+
+        <h2>Contact</h2>
+
+        <p>
+            ResQLink – Smart Emergency Communication and
+            Rescue Coordination System.
+        </p>
+
+        <p>
+            Connecting people through technology when every
+            second matters.
+        </p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h3>🚨 ResQLink</h3>
+
+        <p>
+            Where hope begins, help finds a way.
+            Every life matters.
+        </p>
+
+        <p>
+            FAITH • HOPE • HUMANITY
+        </p>
+
+        <p>
+            © 2026 Team ResQLink. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
